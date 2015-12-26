@@ -4,3 +4,4 @@ Here are some interesting links found along the way of developing this project.
 * https://en.wikipedia.org/wiki/Kerckhoffs%27s_principle [December 25 2015]
 * https://en.wikipedia.org/wiki/Quadtree [December 25 2015]
 * https://en.wikipedia.org/wiki/K-d_tree [December 25 2015]
+* https://en.wikipedia.org/wiki/Fueter%E2%80%93P%C3%B3lya_theorem [December 26 2015]
