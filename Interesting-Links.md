@@ -7,3 +7,4 @@ Here are some interesting links found along the way of developing this project.
 * https://en.wikipedia.org/wiki/Fueter%E2%80%93P%C3%B3lya_theorem [December 26 2015]
 * http://stackoverflow.com/questions/2709593/why-would-an-enum-implement-an-interface [December 26 2015]
 * http://www.yegor256.com/2014/09/16/getters-and-setters-are-evil.html [December 27 2015]
+* https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it [December 27 2015]
