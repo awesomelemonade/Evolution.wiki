@@ -12,3 +12,4 @@ Here are some interesting links found along the way of developing this project.
 * http://www.yegor256.com/2014/09/16/getters-and-setters-are-evil.html [December 27 2015]
 * https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it [December 27 2015]
 * https://robots.thoughtbot.com/5-useful-tips-for-a-better-commit-message [December 28 2015]
+* http://stackoverflow.com/questions/18392885/java-definition-of-methods-and-variables-inside-enums-constant [December 28 2015]
