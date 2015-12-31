@@ -8,6 +8,7 @@ Here are some interesting links found along the way of developing this project.
 * https://en.wikipedia.org/wiki/Fueter%E2%80%93P%C3%B3lya_theorem [December 26 2015]
 * https://en.wikipedia.org/wiki/Level_of_detail [December 29 2015]
 * https://en.wikipedia.org/wiki/Bijection [December 31 2015]
+* https://en.wikipedia.org/wiki/Image_scaling [December 31 2015]
 
 **Coding Styles & Standards**
 * http://stackoverflow.com/questions/2709593/why-would-an-enum-implement-an-interface [December 26 2015]
