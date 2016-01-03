@@ -1,0 +1,1 @@
+* Object Outline using Stencils
