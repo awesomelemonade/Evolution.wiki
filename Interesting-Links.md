@@ -10,6 +10,7 @@ Here are some interesting links found along the way of developing this project.
 * https://en.wikipedia.org/wiki/Bijection [December 31 2015]
 * https://en.wikipedia.org/wiki/Image_scaling [December 31 2015]
 * http://stackoverflow.com/questions/137975/what-is-so-bad-about-singletons [January 1 2016]
+* https://en.wikipedia.org/wiki/Octree [January 12 2016]
 
 **Coding Styles & Standards**
 * http://stackoverflow.com/questions/2709593/why-would-an-enum-implement-an-interface [December 26 2015]
