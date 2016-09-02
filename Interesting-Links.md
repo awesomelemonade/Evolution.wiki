@@ -12,6 +12,8 @@ Here are some interesting links found along the way of developing this project.
 * http://stackoverflow.com/questions/137975/what-is-so-bad-about-singletons [January 1 2016]
 * https://en.wikipedia.org/wiki/Octree [January 12 2016]
 * https://en.wikipedia.org/wiki/Marching_cubes [January 18 2016]
+* https://en.wikipedia.org/wiki/Möller–Trumbore_intersection_algorithm [September 2 2016]
+* http://www.scratchapixel.com/lessons/3d-basic-rendering/minimal-ray-tracer-rendering-simple-shapes/ray-sphere-intersection [September 2 2016]
 
 **Coding Styles & Standards**
 * http://stackoverflow.com/questions/2709593/why-would-an-enum-implement-an-interface [December 26 2015]
