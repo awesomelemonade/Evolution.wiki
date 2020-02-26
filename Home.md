@@ -1,1 +1,1 @@
-Welcome to the Evolution wiki!
+Welcome to Evolution
